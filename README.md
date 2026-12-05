@@ -595,6 +595,7 @@ Please read [CONTRIBUTING](./CONTRIBUTING.md) if you wish to add software.
 
 ## Status Pages
 
+* [AI Cloud Status Monitor MCP](https://github.com/theluckystrike/ai-cloud-status-monitor-mcp) - Open source MCP server tracking live status across AI and cloud providers.
 * [Cachet](https://cachethq.io) - An open source status page system written in PHP.
 
 ## Ticketing systems
