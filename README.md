@@ -82,6 +82,7 @@ Please read [CONTRIBUTING](./CONTRIBUTING.md) if you wish to add software.
 * [SafeKeep](http://safekeep.sourceforge.net/) - Centralized pull-based backup using `rdiff-backup`.
 * [Snebu](http://www.snebu.com/) – Snapshot backup with global multi-client deduplication and transparent compression.
 * [UrBackup](http://www.urbackup.org/) - Another client-server backup system.
+* [Veeam-Backup-Helper](https://github.com/nyomisellers/Veeam-Agent-Veeam-Backup-Replication) - Windows helper utility and PowerShell scripts for Veeam Agent & Backup & Replication automation.
 * [ZBackup](http://zbackup.org/) - A versatile deduplicating backup tool.
 
 *Backup libraries.*
