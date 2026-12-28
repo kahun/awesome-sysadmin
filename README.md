@@ -152,6 +152,7 @@ Please read [CONTRIBUTING](./CONTRIBUTING.md) if you wish to add software.
 
 ## Cloud Storage
 
+* [BharatBox](https://github.com/itspsr/bharatbox) - Self-hosted Google Photos/Drive alternative for photo backups and files on a spare laptop (beta, AGPL-3.0).
 * [git-annex assistant](http://git-annex.branchable.com/assistant/) - A synchronised folder on each of your OSX and Linux computers, Android devices, removable drives, NAS appliances, and cloud services.
 * [nextCloud](https://nextcloud.com) - Provides access to your files via the web
 * [ownCloud](https://owncloud.org) - Provides universal access to your files via the web, your computer or your mobile devices.
